@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="stylesheey4.css">
+  <title>Periodic Table (CSS Grid)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+
+    .periodic-table {
+      display: grid;
+      grid-template-columns: repeat(18, 60px); /* 18 groups (columns) */
+      grid-auto-rows: 60px;
+      gap: 5px;
+      justify-content: center;
+    }
+
+    .element {
+      background-color: #e0e0e0;
+      border: 1px solid #ccc;
+      text-align: center;
+      padding: 5px;
+      font-size: 12px;
+      border-radius: 6px;
+    }
+
+    .element h4 {
+      margin: 2px 0;
+      font-size: 14px;
+    }
+
+    /* Positioning using grid-row and grid-column */
+    .H  { grid-column: 1;  grid-row: 1; }
+    .He { grid-column: 18; grid-row: 1; }
+
+    .Li { grid-column: 1;  grid-row: 2; }
+    .Be { grid-column: 2;  grid-row: 2; }
+    .B  { grid-column: 13; grid-row: 2; }
+    .C  { grid-column: 14; grid-row: 2; }
+    .N  { grid-column: 15; grid-row: 2; }
+    .O  { grid-column: 16; grid-row: 2; }
+    .F  { grid-column: 17; grid-row: 2; }
+    .Ne { grid-column: 18; grid-row: 2; }
+
+  </style>
+</head>
+<body>
+<!-- 
+  <h2>Periodic Table (First 10 Elements)</h2>
+
+  <div class="periodic-table">
+    <div class="element H">
+      <h4>H</h4>
+      <div>1</div>
+    </div>
+    <div class="element He">
+      <h4>He</h4> -->
+      <!-- <div>2</div>
+    </div>
+    <div class="element Li">
+      <h4>Li</h4>
+      <div>3</div>
+    </div> -->
+    <!-- <div class="element Be">
+      <h4>Be</h4>
+      <div>4</div>
+    </div>
+    <div class="element B">
+      <h4>B</h4>
+      <div>5</div>
+    </div>
+    <div class="element C">
+      <h4>C</h4>
+      <div>6</div>
+    </div>
+    <div class="element N">
+      <h4>N</h4> -->
+      <!-- <div>7</div>
+    </div>
+    <div class="element O">
+      <h4>O</h4>
+      <div>8</div>
+    </div>
+    <div class="element F">
+      <h4>F</h4> -->
+      <!-- <div>9</div>
+    </div>
+    <div class="element Ne">
+      <h4>Ne</h4>
+      <div>10</div>
+    </div>
+  </div> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+<body>
+  
+
+
+  <h1>PERIODIC TABLE</h1>
+  <table border="">
+   <tr>
+        <td>
+          <div class="element metal">
+          <div class="element-box">
+        <div class="atomic-number">1</div>
+         <div><h4> H</h4> </div>
+        <div class="element-name">Hydrogen</div>
+      </div>
+      </div>
+    </td>
+       
+        <td colspan="16"></td>
+        <td>
+          <div class="element metal">
+          <div class="element-box">
+          <div class="atomic-number">2</div>
+          <div> <H4>He</H4> </div>
+          <div class="element-name">Helium</div>
+          </div>
+          </div>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+          <div class="element metal">
+          <div class="element-box">
+          <div class="atomic-number">3</div>
+          <div><H4>Li</H4> </div>
+          <div class="element-name">Lithium</div>
+          </div>
+          </div>
+        </td>
+       
+        <td>
+          <div class="element metal">
+          <div class="element-box"></div>
+          <div class="atomic-number">4</div>
+          <div> <H4>Be</H4> </div>
+          <div class="element-name">Berylium</div>
+        </div>
+        </div>
+         <td colspan="10"></td>
+        </td>
+        
+      <td>
+        <div class="element metal">
+        
+          <div class="element-box"></div>
+          <div class="atomic-number">5</div>
+          <div> <H4>B</H4> </div>
+          <DIV class="element-name">Boron</DIV>
+        </div>
+        </td>
+        <td>
+          <div class="element metal">
+          <div class="element-box"></div>
+          <div class="atomic-number">6</div>
+          <div> <H>C</H></div>
+          <DIV class="element-name">Carbon</DIV>
+        </td>
+        <td>
+          <div class="element metal">
+          <div class="element-box"></div>
+          <div class="atomic-number">7</div>
+          <div> <H4>N</H4> </div>
+          <DIV class="element-name">Nitrogen</DIV>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+          <div class="element-box"></div>
+          <div class="atomic-number">8</div>
+          <div> <H4>O</H4> </div>
+          <DIV class="element-name">Oxygen</DIV>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div class="element-box"></div>
+          <div class="atomic-number">9</div>
+          <div> <H4>F</H4></div>
+          <DIV class="element-name">Fluorine</DIV>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div class="element-box"></div>
+          <div class="atomic-number">10</div>
+          <div> <h4>Ne</h4></div>
+          <DIV class="element-name">Neon</DIV>
+          </div>
+        </td>
+        </tr>
+    <tr>
+        <td>
+          <div class="element metal">
+          <div class="element-box">
+        <div class="atomic-number">11</div>
+         <div><h4> Na</h4> </div>
+        <div class="element-name">Sodium</div>
+      </div>
+      </div>
+    </td>
+       <td>
+        <div class="element metal">
+          <DIV>
+            <div class="element-box"></div>
+            <div class="atomic-number">12</div>
+            <div> <H4>Mg</H4></div>
+            <div class="element-name">Megnisum</div>
+          </DIV>
+          </div>
+         <td colspan="10"></td>
+         </td>
+        <td>
+          <div class="element pometal">
+          <div>
+          <div class="element-box"></div>
+          <div class="atomic-number">13</div>
+          <div> <H4>Al</H4></div>
+          <div class="element-name">Aluminium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element jometal">
+          <div>
+          <div class="element-box"></div>
+          <div class="atomic-number">14</div>
+          <div> <H4>Si</H4></div>
+          <div class="element-name">Silicon</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element jometal">
+          <div>
+          <div class="element-box"></div>
+          <div class="atomic-number">15</div>
+          <div> <H4>P</H4></div>
+          <div class="element-name">Phosphours</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element jometal">
+          <div>
+          <div class="element-box"></div>
+          <div class="atomic-number">16</div>
+          <div> <H4>S</H4></div>
+          <div class="element-name">Sulfur</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element jometal">
+          <div>
+          <div class="element-box"></div>
+          <div class="atomic-number">17</div>
+          <div> <h4>Cl</h4></div>
+          <div class="element-name">Clorine</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element jometal">
+          <div>
+          <div class="element-box"></div>
+          <div class="atomic-number">18</div>
+          <div> <h4>Ar</h4> </div>
+          <div class="element-name">Argon</div>
+          </div>
+          </div>
+        </td>
+    </tr>
+    <tr>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">19</div>
+            <div> <h4>k</h4> </div>
+            <div class="element-name">Potassium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">20</div>
+            <div><H4>Ca</H4></div>
+            <div class="element-name">Calcium</div>
+          </div>
+        </td>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">21</div>
+            <div> <H4>Sc</H4></div>
+            <div class="element-name">Scandium</div>
+          </div>
+        </td>
+        <td>
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">22</div>
+            <div> <H4>Ti</H4></div>
+            <div class="element-name">Titanium</div>
+          </div>
+          </div>
+        </td>
+        <td> 
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">23</div>
+            <div> <h4>V</h4></div>
+            <div class="element-name">Vanadium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           
+          <div>
+             <div class="element nonmetal">
+            <div class="element-box"></div>
+            <div class="atomic-number">24</div>
+            <div> <H4>Cr</H4></div>
+            <div class="element-name">Chromium</div>
+          </div></div>
+       
+        </td>
+        <td>
+       <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">25</div>
+            <div> <H4>Mn</H4></div>
+            <div class="element-name">Manganese</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">26</div>
+            <div> <H4>Fe</H4></div>
+            <div class="element-name">Iron</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">27</div>
+            <div> <H4>Co</H4></div>
+            <div class="element-name">Cobalt</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">28</div>
+            <div> <H4>Ni</H4></div>
+            <div class="element-name">Nickel</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">29</div>
+            <div> <h4>Cu</h4></div>
+            <div class="element-name">Copper</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">30</div>
+            <div> <H4>Zn</H4></div>
+            <div class="element-name">Zink</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div>
+             <div class="element pometal">
+            <div class="element-box"></div>
+            <div class="atomic-number">31</div>
+            <div> <H4>Ga</H4></div>
+            <div class="element-name">Gallium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">32</div>
+            <div> <H4>Ge</H4></div>
+            <div class="element-name">Germanium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">33</div>
+            <div> <H4>Ar</H4></div>
+            <div class="element-name">Arsenic</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">34</div>
+            <div> <H4>Se</H4></div>
+            <div class="element-name">Selenium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">35</div>
+            <div> <H4>Br</H4></div>
+            <div class="element-name">Bromine</div>
+          </div>
+          </div>
+        </td>
+        <td><div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">36</div>
+            <div><h4>Kr</h4></div>
+            <div class="element-name">Krypton</div>
+          </div>
+          </div>
+        </td>
+    </tr>
+    <tr>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">37</div>
+            <div> <h4>Rb</h4></div>
+            <div class="element-name">Rubidium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">38</div>
+            <div> <h4>Sr</h4></div>
+            <div class="element-name">Strontium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">39</div>
+            <div> <h4>Y</h4></div>
+            <div class="element-name">Yttrium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+            <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">40</div>
+            <div> <h4>Zr</h4></div>
+            <div class="element-name">Zirkonium</div>
+          </div>
+              </div>
+        </td>
+        <td>
+           <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">41</div>
+            <div><h4>Nb</h4></div>
+            <div class="element-name">Niobium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">42</div>
+            <div><h4>Mo</h4></div>
+            <div class="element-name">Molybdiniom</div>
+          </div>
+          </div>
+        </td>
+        <td>    
+           <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">43</div>
+            <div> <h4>Tc</h4></div>
+            <div class="element-name">Technitium</div>
+          </div>
+          </div>      
+        </td>
+        <td>
+          <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">44</div>
+            <div><h4>Ru</h4></div>
+            <div class="element-name">Ruthenium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">45</div>
+            <div> <h4>Rh</h4></div>
+            <div class="element-name">Rhodium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">46</div>
+            <div> <h4>Pd</h4></div>
+            <div class="element-name">Plladium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">47</div>
+            <div><h4>Ag</h4></div>
+            <div class="element-name">Silver</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">48</div>
+            <div><h4>Cd</h4></div>
+            <div class="element-name">Cadmium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">49</div>
+            <div><H4>In</H4></div>
+            <div class="element-name">Indium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">50</div>
+            <div><H4>Sn</H4></div>
+            <div class="element-name">Tin</div>
+          </div>
+        </td>
+        <td>
+          
+           <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">51</div>
+            <div><H4>Sb</H4></div>
+            <div class="element-name">Antymony</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">52</div>
+            <div><H4>Te</H4></div>
+            <div class="element-name">Tellurium</div>
+          </div>
+          
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">53</div>
+            <div><H4>I</H4></div>
+            <div class="element-name">Iodine</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">54</div>
+            <div><H4>Xe</H4></div>
+            <div class="element-name">xenon</div>
+          </div>
+          </div>
+        </td>
+    </tr>
+    <tr>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">55</div>
+            <div><H4>Cs</H4></div>
+            <div class="element-name">Caesium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">56</div>
+            <div><H4>Ba</H4></div>
+            <div class="element-name">Barium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">57</div>
+            <div><H4>La</H4></div>
+            <div class="element-name">Lanthanum</div>
+          </div>
+          </div>
+        </td> 
+        <td>
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">72</div>
+            <div><H4>Hf</H4></div>
+            <div class="element-name">Hfnium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          
+           <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">73</div>
+            <div><H4>Ta</H4></div>
+            <div class="element-name">Tantalium</div>
+          </div></div>
+        </td>
+        <td>
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">74</div>
+            <div><H4>W</H4></div>
+            <div class="element-name">Tungstun</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">75</div>
+            <div><H4>Re</H4></div>
+            <div class="element-name">Rhenium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">76</div>
+            <div><H4>Os</H4></div>
+            <div class="element-name">Osmium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">77</div>
+            <div><H4>Ir</H4></div>
+            <div class="element-name">Iridum</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">78</div>
+            <div><H4>Pt</H4></div>
+            <div class="element-name">Platinum</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">79</div>
+            <div><H4>Au</H4></div>
+            <div class="element-name">Gold</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">80</div>
+            <div><H4>Hg</H4></div>
+            <div class="element-name">mercury</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">81</div>
+            <div><H4>Ti</H4></div>
+            <div class="element-name">Thallium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">82</div>
+            <div><H4>Pb</H4></div>
+            <div class="element-name">Lead</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">83</div>
+            <div><H4>Bi</H4></div>
+            <div class="element-name">Bismuth</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">84</div>
+            <div><H4>Po</H4></div>
+            <div class="element-name">Polonium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">85</div>
+            <div><H4>At</H4></div>
+            <div class="element-name">Astatine</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">86</div>
+            <div><H4>Rn</H4></div>
+            <div class="element-name">Radon</div>
+          </div>
+          </div>
+        </td>
+    </tr>
+    <tr>
+        <td>
+          <div>
+          <div class="element metal">
+            <div class="element-box"></div>
+            <div class="atomic-number">87</div>
+            <div><H4>Fr</H4></div>
+            <div class="element-name">Fransium</div>
+          </div>
+          </div>
+        </td> 
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">88</div>
+            <div><H4>Ra</H4></div>
+            <div class="element-name">Radium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element metal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">89</div>
+            <div><H4>Ac</H4></div>
+            <div class="element-name">Actinum</div>
+          </div>
+        </div>
+        </td>
+        <td>
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">104</div>
+            <div><H4>Rf</H4></div>
+            <div class="element-name">Rutherfordium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">105</div>
+            <div><H4>Db</H4></div>
+            <div class="element-name">Dubnium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">106</div>
+            <div><H4>Sg</H4></div>
+            <div class="element-name">Saiborgium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nonmetal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">107</div>
+            <div><H4>Bh</H4></div>
+            <div class="element-name">Bohrium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+           <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">108</div>
+            <div><h4>Hs</h4></div>
+            <div class="element-name">Hassium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element nometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">109</div>
+            <div><h4>Mt</h4></div>
+            <div class="element-name">Meitnerium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">110</div>
+            <div><h4>Ds</h4></div>
+            <div class="element-name">Darmstadium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">111</div>
+            <div><h4>Rg</h4></div>
+            <div class="element-name">Roentgenium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">112</div>
+            <div><h4>Cn</h4></div>
+            <div class="element-name">Coperinecium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">113</div>
+            <div><h4>Nh</h4></div>
+            <div class="element-name">Nihonium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">114</div>
+            <div><h4>Fl</h4></div>
+            <div class="element-name">Flerovium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">115</div>
+            <div><h4>Mc</h4></div>
+            <div class="element-name">Mosocovium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">116</div>
+            <div><h4>Li</h4></div>
+            <div class="element-name">Livermorium</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element pometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">117</div>
+            <div><h4>Ts</h4></div>
+            <div class="element-name">Tennessine</div>
+          </div>
+          </div>
+        </td>
+        <td>
+          <div class="element jometal">
+          <div>
+            <div class="element-box"></div>
+            <div class="atomic-number">118</div>
+            <div><h4>Og</h4></div>
+            <div class="element-name">Oganesson</div>
+          </div>
+          </div>
+        </td>
+    </tr>
+    </tr>
+    </table>
+</body>
+</html>
